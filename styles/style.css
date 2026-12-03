@@ -1204,7 +1204,7 @@ a.nav-link-primary:hover {
   align-items: flex-start;
   justify-content: flex-start;
   flex-direction: column;
-  background: var(--color-bg-project-description);
+  background: #fffcfc;
   padding: var(--padding-small);
   width: 100%;
   margin-bottom: 1rem; /* Space below the description */
@@ -1599,9 +1599,9 @@ to keep your styles reusable and consistent.
     width: 65%;
   }
 
-  .project-image-container,
   .project-description-container {
     flex-direction: row;
+    padding: var(--padding-medium);
   }
 
   .section-container {
@@ -1619,6 +1619,7 @@ to keep your styles reusable and consistent.
 
   .project-navigation {
     justify-content: flex-start;
+    width: 100%;
   }
 
   .arrow {
