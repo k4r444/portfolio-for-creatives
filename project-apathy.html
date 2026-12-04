@@ -129,35 +129,17 @@
           />
         </figure>
 
-        <div class="project-image-container">
-          <figure class="project-image">
-            <img
-              src="assets/apathy/apathy-poster-snow-angels.jpg"
-              width="1920"
-              height="1080"
-              loading="lazy"
-              alt="Describe your project"
-            />
-          </figure>
-          <figure class="project-image">
-            <img
-              src="assets/apathy/apathy-poster-forest.jpg"
-              width="1920"
-              height="1080"
-              loading="lazy"
-              alt="A poster including a phone screen with a deer in a forest"
-            />
-          </figure>
-        </div>
-        <figure class="project-image">
-          <img
-            src="assets/apathy/apathy-poster-snowboarder.jpg"
-            width="1920"
-            height="1080"
-            loading="lazy"
-            alt="A poster including a phone screen with a snowboarder off to the side"
-          />
-        </figure>
+        <video
+          class="project-image"
+          src="assets/apathy/apathy-instgram-page.mp4"
+          width="1920"
+          height="auto"
+          muted=""
+          loop=""
+          playsinline=""
+          onmouseover="this.play()"
+          onmouseout="this.pause();this.currentTime=0;"
+        ></video>
       </main>
     </div>
     <div class="project-description-container">
@@ -215,10 +197,9 @@
       </li>
 
       <li class="footer-full-width">
-        <p><a href="#top">Back to top</a></p>
         <p class="footer-fineprint">
-          &copy; <span id="copyright-years">2020-</span>. Hand crafted with love
-          by Kara du Plessis
+          &copy; <span id="copyright-years"></span>. Hand crafted with love by
+          Kara du Plessis
         </p>
         <script>
           document.getElementById("copyright-years").textContent +=
@@ -228,7 +209,7 @@
     </ul>
 
     <div id="myID" class="bottomMenu hide">
-      <a href="project-chrysalis.html">Next Project</a>
+      <a href="project-chrysalis.html"></a>
     </div>
 
     <script>
