@@ -111,7 +111,7 @@
   --h3-color: #000000;
   --h4-color: #000000;
   --h5-color: #000000;
-  --h6-color: #000000;
+  --h6-color: #595959;
   --h7-color: #000000;
   /* Special Text Colours */
   --color-text-holding-title: #ebedf0;
@@ -478,13 +478,13 @@ h4 {
 h5 {
   font-size: 1.1rem;
   line-height: 1.2;
-  font-weight: 300;
-  margin-bottom: 0rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
   color: var(--h5-color);
 }
 
 h6 {
-  font-size: 1rem;
+  font-size: 0.85rem;
   line-height: 1.2;
   font-weight: 300;
   margin-bottom: 1rem;
@@ -582,7 +582,7 @@ sup {
 
 /* 🏷️ Project category label — displays the type or role of the project */
 .work-grid-project-category {
-  color: var(--color-text-primary);
+  color: #727272;
 }
 
 /*
@@ -1210,6 +1210,10 @@ a.nav-link-primary:hover {
   margin-bottom: 1rem; /* Space below the description */
 }
 
+.project-list-title {
+  color: #79c9bb;
+}
+
 /* Column styles for one-column, two-column and four-column layouts (mobile-first) */
 .col-1,
 .col-2,
@@ -1259,7 +1263,9 @@ a.nav-link-primary:hover {
 /* ------------------------------- */
 /* 📜 Project info list styles */
 /* ------------------------------- */
-
+.project-information {
+  width: 45%;
+}
 .project-info-list {
   margin-bottom: 1rem;
 }
