@@ -1003,7 +1003,7 @@ a.nav-link-primary:hover {
 /* Image section in the About page grid */
 .about-grid-image {
   grid-column: 1 / 2; /* Image spans the first column */
-  grid-row: 1 / 2; /* Image spans the first row */
+  grid-row: 0 / 2; /* Image spans the first row */
 }
 
 /* Text section in the About page grid */
